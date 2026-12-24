@@ -1,3 +1,4 @@
+<img width="1920" height="1040" alt="trimcore" src="https://github.com/user-attachments/assets/c6d2f010-74d7-49f4-9db0-d7a4c31e1173" />
 # TrimCore
 
 A lightweight RAM, CPU and disk I/O optimizer for Windows, written in Go with no external dependencies. It runs in the system tray and has a local web panel (EN, RU, TR, TK).
