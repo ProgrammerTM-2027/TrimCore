@@ -1,0 +1,6 @@
+*.exe
+*.tmp
+*.old
+*.bad
+config.json
+arac.log
